@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Gravity</title>
+    <link rel="stylesheet" href="./login.css">
+    <link rel="shortcut icon" href="./svg_logo/Ativo 4.svg" type="image/x-icon">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    </style>
+
+    <script src="./login.js" defer></script>
+
+</head>
+
+<body>
+
+    <main class="pagina-login">
+
+        <!-- LADO ESQUERDO -->
+
+        <section class="painel-login">
+
+            <img src="./svg_logo/Ativo 3.svg" class="logo-login" alt="Gravity">
+
+            <div class="texto-painel">
+
+                <span>Acesso fácil.</span>
+
+                <p>
+                    Acesse sua conta e<br>
+                    conecte-se ao universo<br>
+                    de soluções da Gravity.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LADO DIREITO -->
+
+        <section class="area-login">
+
+            <div class="conteudo-login">
+
+                <h1>Crie uma conta</h1>
+
+                <p class="descricao-login">
+                    Acesse seu login para ver seus pontos,
+                    atualizações e eventos futuros em um só lugar.
+                </p>
+
+
+                <!-- FORMULÁRIO -->
+
+                <form class="formulario-login" id="formLogin">
+
+                    <!-- EMAIL -->
+
+                    <div class="campo-login">
+
+                        <label for="email">
+                            Seu email:
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail..."
+                            autocomplete="email" required>
+
+                    </div>
+
+
+                    <!-- SENHA -->
+
+                    <div class="campo-login">
+
+                        <label for="senha">
+                            Senha:
+                        </label>
+
+                        <div class="campo-senha">
+
+                            <input type="password" id="senha" name="senha" placeholder="Digite sua senha..."
+                                autocomplete="current-password" required>
+
+                            <button type="button" class="mostrar-senha" id="mostrarSenha" aria-label="Mostrar senha"
+                                aria-pressed="false">
+
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOTÃO PRINCIPAL -->
+
+                    <button type="submit" class="botao-comecar">
+                        Começar
+                    </button>
+
+                    <p id="mensagemLogin" class="mensagem-login" role="status"></p>
+
+                </form>
+
+
+                <!-- LOGIN COM REDES -->
+
+                <p class="continuar-login">
+                    Ou continue com:
+                </p>
+
+                <div class="redes-login">
+
+                    <button type="button" class="botao-social" aria-label="Continuar com LinkedIn">
+                        <img src="./SVGS FOOTER/linkedin.svg" alt="">
+                    </button>
+
+                    <button type="button" class="botao-social" aria-label="Continuar com Apple">
+                        <img src="./svgs login/apple.svg" alt="">
+                    </button>
+
+                    <button type="button" class="botao-social" aria-label="Continuar com Google">
+                        <img src="./svgs login/google.svg" alt="">
+                    </button>
+
+                </div>
+
+
+                <!-- CADASTRO -->
+
+                <p class="cadastro-login">
+
+                    Não tem uma conta?
+
+                    <a href="./cadastro.html">
+                        Cadastre-se
+                    </a>
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
